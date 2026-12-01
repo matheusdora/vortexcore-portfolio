@@ -1,13 +1,22 @@
 # Portfólio VortexCore
 
-Projetos de desenvolvimento de software, automação e gestão de TI.
+Cases de desenvolvimento de software, e-commerce, plataformas digitais e automação de processos. Cada case apresenta as tecnologias utilizadas, o que foi validado e uma sugestão de evidência.
 
-| Projeto | Escopo |
-| --- | --- |
-| [Medprice](projetos/medprice/README.md) | E-commerce Shopify, variantes e experiência de compra |
-| [EXMED360](projetos/exmed360/README.md) | Evolução de software, mensagens via Meta, webhooks e operação Docker na AWS |
-| [Medi Brasil](projetos/medi-brasil/README.md) | Automação do SAC e atendimento no site e WhatsApp |
+## Automação de atendimento
 
-Contato para projetos de desenvolvimento ou gestão de TI pelo [perfil de Matheus Faria Dora](https://github.com/matheusdora).
+- [Chatbot e automação de atendimento no WhatsApp](projetos/automacao/atendimento-multicanal/README.md) — O chatbot do site e a automação no WhatsApp coletam informações e direcionam o cliente ao contato adequado. A equipe do SAC acompanha status e prazos em um resumo diário no Outlook.
 
-[Guia de evidências e exemplos fictícios](EVIDENCIAS.md)
+## Plataformas digitais
+
+- [Do convite à vaga confirmada pelo WhatsApp](projetos/plataformas/confirmacao-whatsapp/README.md) — Permitir que o participante confirme sua inscrição a partir do convite.
+- [Do check-in ao certificado](projetos/plataformas/check-in-e-certificado/README.md) — Registrar presença e emitir certificados com menos trabalho manual.
+- [Cadastro por perfil e programa de embaixadores](projetos/plataformas/cadastro-por-perfil/README.md) — Dar entradas distintas a estudantes, médicos e instituições.
+
+## E-commerce
+
+- [Variantes, preço e desconto no e-commerce](projetos/ecommerce/variantes-preco-e-desconto/README.md) — Mostrar somente combinações existentes e manter o preço coerente com a escolha do cliente.
+- [Encaminhamento ao checkout integrado](projetos/ecommerce/checkout-integrado/README.md) — Evitar botões duplicados e investigar o encaminhamento inesperado ao checkout da plataforma.
+- [Rolagem estável na página de produto](projetos/ecommerce/rolagem-pagina-produto/README.md) — Restabelecer o fim da página e o acesso ao rodapé.
+- [URLs canônicas e links de produto](projetos/ecommerce/urls-canonicas/README.md) — Alinhar os caminhos internos à URL canônica do produto e preservar a navegação das categorias.
+
+[Contato para projetos](https://linktr.ee/VortexCore)
