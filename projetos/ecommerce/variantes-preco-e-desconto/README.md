@@ -51,10 +51,10 @@ A prévia usa o catálogo fictício local. O snippet demonstra a origem dos dado
 
 ### Abrir a prévia interativa
 
-Na raiz do repositório, inicie um servidor HTTP local com Python 3:
+Na raiz do repositório, inicie o servidor com Node.js:
 
 ```sh
-python -m http.server 8000 --bind 127.0.0.1
+node projetos/ecommerce/variantes-preco-e-desconto/previa/servidor.mjs
 ```
 
-Abra [a página da demonstração](http://127.0.0.1:8000/projetos/ecommerce/variantes-preco-e-desconto/previa/). Selecione **Flex → M** e confira **R$ 89,00**, com **R$ 100,00** como preço anterior. Em seguida, selecione **Sport** e confira que o preço anterior desaparece e a compra só fica disponível depois de escolher **G**. Use **Ctrl+C** para parar o servidor.
+Abra [a página da demonstração](http://127.0.0.1:8000/). Selecione **Flex → M** e confira **R$ 89,00**, com **R$ 100,00** como preço anterior. Em seguida, selecione **Sport** e confira que o preço anterior desaparece e a compra só fica disponível depois de escolher **G**. Use **Ctrl+C** para parar o servidor.
