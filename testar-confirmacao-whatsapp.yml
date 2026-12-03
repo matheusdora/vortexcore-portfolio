@@ -1,0 +1,27 @@
+name: Testar confirmação pelo WhatsApp
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  testar:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: projetos/plataformas/confirmacao-whatsapp/exemplo
+
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+
+      - name: Executar demonstração
+        run: node demo.ts
+
+      - name: Rodar testes
+        run: node --test confirmacao.test.ts
