@@ -33,4 +33,10 @@ node --test projetos/ecommerce/variantes-preco-e-desconto/exemplo/variantes.test
 
 [Regra de seleção e catálogo fictício](exemplo/variantes.mjs) · [Testes](exemplo/variantes.test.mjs)
 
-Uma arte mobile pode mostrar a abertura sem seleção, a escolha válida e a barra de preço. O exemplo público cobre a regra de seleção e preço em JavaScript.
+## 📱 Sequência mobile
+
+As telas abaixo são recriações com dados fictícios. Elas ilustram a regra de seleção e preço do exemplo público.
+
+| 1. Ao abrir | 2. Flex com tamanho M | 3. Ao trocar para Sport |
+| --- | --- | --- |
+| ![Modelo e tamanho sem seleção](evidencias/1-sem-selecao.png) | ![Flex M em estoque, de R$ 100,00 por R$ 89,00](evidencias/2-flex-promocao.png) | ![Sport com a opção G sem seleção e barra pedindo um tamanho](evidencias/3-sport-sem-tamanho.png) |
