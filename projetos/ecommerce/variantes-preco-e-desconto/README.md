@@ -19,3 +19,18 @@ O histórico do tema registra os ajustes. Inclua uma gravação dos cenários pa
 ## 📚 Evidência sugerida
 
 Gravar a página sem seleção, uma combinação indisponível e uma escolha válida com preço e desconto. Usar produtos fictícios.
+
+## 📚 Demonstração com dados fictícios
+
+O exemplo em JavaScript recria a regra de seleção localmente. A busca lista os tamanhos existentes no modelo e sinaliza quais estão esgotados. O preço aparece após uma combinação válida. Se o tamanho anterior não existir no novo modelo, a compra fica indisponível até o cliente escolher uma opção válida.
+
+Na raiz do repositório, com Node.js:
+
+```sh
+node projetos/ecommerce/variantes-preco-e-desconto/exemplo/demo.mjs
+node --test projetos/ecommerce/variantes-preco-e-desconto/exemplo/variantes.test.mjs
+```
+
+[Regra de seleção e catálogo fictício](exemplo/variantes.mjs) · [Testes](exemplo/variantes.test.mjs)
+
+Uma arte mobile pode mostrar a abertura sem seleção, a escolha válida e a barra de preço. O exemplo público cobre a regra de seleção e preço em JavaScript.
