@@ -35,4 +35,6 @@ node --test projetos/automacao/sac-prazos-email/exemplo/resumo.test.mjs
 
 [Regra do resumo](exemplo/resumo.mjs) · [Dados de exemplo](exemplo/atendimentos.json) · [Testes](exemplo/resumo.test.mjs)
 
-![Resumo diário recriado com dados fictícios](evidencias/1-resumo-diario.png)
+| 1. Identificar o atraso | 2. Abrir o e-mail pelo assunto | 3. Conferir o resumo atualizado |
+| --- | --- | --- |
+| ![SAC-001 em atraso no resumo](evidencias/1-resumo-diario.png) | ![Acesso ilustrativo ao e-mail original quando há vínculo](evidencias/2-email-original.png) | ![SAC-001 encerrado no resumo atualizado](evidencias/3-resumo-atualizado.png) |
