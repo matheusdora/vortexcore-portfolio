@@ -1,0 +1,21 @@
+{% comment %}
+  Exemplo independente para um produto de teste. As opções Modelo e Tamanho
+  devem estar configuradas como primeira e segunda opções, respectivamente.
+  Os dados são lidos do atributo com JSON.parse(element.dataset.variantes).
+{% endcomment %}
+
+{% capture variantes_json %}
+[
+  {% for variante in product.variants %}
+    {
+      "id": {{ variante.id | json }},
+      "modelo": {{ variante.option1 | json }},
+      "tamanho": {{ variante.option2 | json }},
+      "preco": {{ variante.price | json }},
+      "precoAnterior": {{ variante.compare_at_price | json }},
+      "disponivel": {{ variante.available | json }}
+    }{% unless forloop.last %},{% endunless %}
+  {% endfor %}
+]
+{% endcapture %}
+<div data-variantes="{{ variantes_json | strip | escape }}" hidden></div>

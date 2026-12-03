@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Variantes no e-commerce | VortexCore</title>
+  <link rel="stylesheet" href="./estilos.css">
+  <script type="module" src="./loja.mjs"></script>
+</head>
+<body>
+  <main>
+    <a class="marca" href="../README.md">VortexCore</a>
+    <h1>Joelheira esportiva</h1>
+    <p>Demonstração com dados fictícios.</p>
+    <section aria-labelledby="titulo-modelo">
+      <h2 id="titulo-modelo">Modelo</h2>
+      <div id="modelos" class="opcoes"></div>
+    </section>
+    <section aria-labelledby="titulo-tamanho">
+      <h2 id="titulo-tamanho">Tamanho</h2>
+      <div id="tamanhos" class="opcoes"></div>
+    </section>
+    <p id="retorno" role="status"></p>
+  </main>
+  <footer class="barra">
+    <div class="barra-conteudo">
+      <div id="precos" aria-live="polite">
+        <s id="preco-anterior" hidden></s>
+        <strong id="preco-atual" hidden></strong>
+      </div>
+      <button id="comprar" type="button" disabled>Selecione as opções</button>
+    </div>
+  </footer>
+</body>
+</html>
