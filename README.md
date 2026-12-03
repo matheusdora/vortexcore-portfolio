@@ -1,34 +1,23 @@
-# Chatbot e automação de atendimento no site e no WhatsApp
+# Portfólio VortexCore
 
-## 🎯 Problema
+Cases de desenvolvimento de software, e-commerce, plataformas digitais e automação de processos. Cada case apresenta as tecnologias utilizadas, o que foi validado e uma sugestão de evidência.
 
-Direcionar o cliente ao contato adequado com o contexto da solicitação.
+## Automação de atendimento
 
-## 🛠️ Solução
+- [Chatbot e automação de atendimento no site e no WhatsApp](projetos/automacao/atendimento-multicanal/README.md) — Coleta dados da solicitação e direciona o cliente ao contato adequado.
+- [Acompanhamento de prazos do SAC por e-mail](projetos/automacao/sac-prazos-email/README.md) — Reúne status, prazos e atrasos em um resumo diário no Outlook.
 
-No site e no WhatsApp, o chatbot coleta a solicitação, a cidade e o estado. O fluxo consulta uma base de contatos e direciona o cliente para uma loja parceira, um representante ou o SAC, conforme o pedido e a localização.
+## Plataformas digitais
 
-## 🛠️ Tecnologias utilizadas
+- [Do convite à vaga confirmada pelo WhatsApp](projetos/plataformas/confirmacao-whatsapp/README.md) — Permitir que o participante confirme sua inscrição a partir do convite.
+- [Do check-in ao certificado](projetos/plataformas/check-in-e-certificado/README.md) — Registrar presença e emitir certificados com menos trabalho manual.
+- [Cadastro por perfil e programa de embaixadores](projetos/plataformas/cadastro-por-perfil/README.md) — Dar entradas distintas a estudantes, médicos e instituições.
 
-Chatwoot, n8n, WordPress e WhatsApp.
+## E-commerce
 
-## ✅ Validação
+- [Variantes, preço e desconto no e-commerce](projetos/ecommerce/variantes-preco-e-desconto/README.md) — Mostrar somente combinações existentes e manter o preço coerente com a escolha do cliente.
+- [Encaminhamento ao checkout integrado](projetos/ecommerce/checkout-integrado/README.md) — Evitar botões duplicados e investigar o encaminhamento inesperado ao checkout da plataforma.
+- [Rolagem estável na página de produto](projetos/ecommerce/rolagem-pagina-produto/README.md) — Restabelecer o fim da página e o acesso ao rodapé.
+- [URLs canônicas e links de produto](projetos/ecommerce/urls-canonicas/README.md) — Alinhar os caminhos internos à URL canônica do produto e preservar a navegação das categorias.
 
-Testes funcionais validaram a coleta de informações e o direcionamento no site e no WhatsApp.
-
-## 📚 Demonstração com dados fictícios
-
-As imagens recriam a conversa no WhatsApp. A mesma regra de encaminhamento é apresentada para os dois canais. O exemplo em JavaScript roda localmente com Node.js e usa apenas uma base fictícia, sem conectar a serviços externos.
-
-Na raiz do repositório:
-
-```sh
-node projetos/automacao/atendimento-multicanal/exemplo/demo.mjs
-node --test projetos/automacao/atendimento-multicanal/exemplo/direcionamento.test.mjs
-```
-
-[Regra de direcionamento](exemplo/direcionamento.mjs) · [Base de exemplo](exemplo/contatos.json) · [Testes](exemplo/direcionamento.test.mjs)
-
-| 1. Coleta da solicitação e da localização | 2. Direcionamento para uma loja parceira |
-| --- | --- |
-| ![Chatbot coleta a solicitação, a cidade e o estado](evidencias/1-coleta.png) | ![Chatbot sugere uma loja parceira fictícia](evidencias/2-direcionamento.png) |
+[Contato para projetos](https://linktr.ee/VortexCore)
