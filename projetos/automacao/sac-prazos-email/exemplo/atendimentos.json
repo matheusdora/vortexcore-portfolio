@@ -1,0 +1,5 @@
+[
+  {"id":"SAC-001","assunto":"Orientação sobre um pedido","prazo":"2026-12-03T14:00:00Z","urlEmail":"https://example.invalid/email/SAC-001"},
+  {"id":"SAC-002","assunto":"Dúvida sobre atendimento","prazo":"2026-12-03T18:00:00Z"},
+  {"id":"SAC-003","assunto":"Solicitação concluída","prazo":"2026-12-03T13:00:00Z","encerradoEm":"2026-12-03T12:00:00Z"}
+]

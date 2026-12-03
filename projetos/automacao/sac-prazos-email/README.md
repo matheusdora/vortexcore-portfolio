@@ -16,6 +16,23 @@ JavaScript (Google Apps Script), Chatwoot e Microsoft Outlook.
 
 O teste funcional validou a atualização do status no resumo após o encerramento de um atendimento pelo Outlook.
 
-## 📚 Evidência sugerida
+## 📚 Demonstração com dados fictícios
 
-Recriar um resumo com solicitações fictícias e mostrar a mudança de status após encerrar um atendimento.
+A demonstração em JavaScript recria a regra do resumo. Ela compara os prazos com um horário de referência em UTC, classifica os atendimentos e só inclui o link do e-mail quando há vínculo. Em seguida, simula o encerramento de um atendimento e recalcula o resumo. A execução usa arquivos locais e não envia e-mails nem acessa o Outlook.
+
+| Atendimento | Antes | Após encerrar SAC-001 |
+| --- | --- | --- |
+| SAC-001 | Em atraso | Encerrado |
+| SAC-002 | No prazo | No prazo |
+| SAC-003 | Encerrado | Encerrado |
+
+Na raiz do repositório, com Node.js:
+
+```sh
+node projetos/automacao/sac-prazos-email/exemplo/demo.mjs
+node --test projetos/automacao/sac-prazos-email/exemplo/resumo.test.mjs
+```
+
+[Regra do resumo](exemplo/resumo.mjs) · [Dados de exemplo](exemplo/atendimentos.json) · [Testes](exemplo/resumo.test.mjs)
+
+![Resumo diário recriado com dados fictícios](evidencias/1-resumo-diario.png)
