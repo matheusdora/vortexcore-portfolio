@@ -16,6 +16,14 @@ Shopify e Yampi no fluxo de checkout. Liquid e JavaScript no tema.
 
 O ajuste foi feito no tema. A recorrência da falha intermitente depende de validação na loja publicada.
 
-## 📚 Evidência sugerida
+## 📚 Evidência reproduzível com dados fictícios
 
-Mostrar o fluxo com o provedor disponível e indisponível em ambiente de teste, registrando o destino de cada tentativa.
+Modela uma regra de referência para o botão de finalização. Quando o provedor está indisponível, a simulação indica que o redirecionamento deve aguardar. Os testes exercitam a decisão local. A inicialização do provedor, a quantidade de botões na página e o destino final exigem validação no tema publicado.
+
+[Ver o exemplo e os testes](exemplo/evidencia.test.mjs).
+
+Na raiz do repositório, execute com Node.js:
+
+```sh
+node --test projetos/ecommerce/checkout-integrado/exemplo/evidencia.test.mjs
+```

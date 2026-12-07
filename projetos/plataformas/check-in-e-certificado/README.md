@@ -16,6 +16,14 @@ TypeScript na API da plataforma. O fluxo integra o registro de presença à emis
 
 A prevenção de duplicidade foi validada com dados simulados. A emissão e a entrega do aviso em uma experiência real seguem pendentes de confirmação.
 
-## 📚 Evidência sugerida
+## 📚 Evidência reproduzível com dados fictícios
 
-Demonstrar dois check-ins para uma mesma inscrição fictícia e registrar o resultado esperado e observado.
+Simula duas leituras da mesma inscrição fictícia. A primeira registra a presença e cria um identificador de certificado. A segunda devolve o registro existente. O exemplo usa memória local e simula a emissão, sem gerar um PDF ou enviar avisos.
+
+[Ver o exemplo e os testes](exemplo/evidencia.test.mjs).
+
+Na raiz do repositório, execute com Node.js:
+
+```sh
+node --test projetos/plataformas/check-in-e-certificado/exemplo/evidencia.test.mjs
+```

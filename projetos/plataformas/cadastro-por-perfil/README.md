@@ -16,6 +16,14 @@ HTML, CSS e JavaScript na página inicial. TypeScript na API da plataforma.
 
 O formulário de contato foi validado em produção.
 
-## 📚 Evidência sugerida
+## 📚 Evidência reproduzível com dados fictícios
 
-Recriar a página inicial e o formulário em uma interface genérica com dados fictícios.
+Testa três caminhos de cadastro por perfil e uma rota separada para o programa de embaixadores. Um perfil desconhecido permanece sem destino.
+
+[Ver o exemplo e os testes](exemplo/evidencia.test.mjs).
+
+Na raiz do repositório, execute com Node.js:
+
+```sh
+node --test projetos/plataformas/cadastro-por-perfil/exemplo/evidencia.test.mjs
+```

@@ -16,10 +16,6 @@ Shopify, Liquid, JavaScript, HTML e CSS.
 
 O histórico do tema registra os ajustes. Inclua uma gravação dos cenários para documentar o comportamento observado.
 
-## 📚 Evidência sugerida
-
-Gravar a página sem seleção, uma combinação indisponível e uma escolha válida com preço e desconto. Usar produtos fictícios.
-
 ## 📚 Demonstração com dados fictícios
 
 O exemplo em JavaScript recria a regra de seleção localmente. A busca lista os tamanhos existentes no modelo e sinaliza quais estão esgotados. O preço aparece após uma combinação válida. Se o tamanho anterior não existir no novo modelo, a compra fica indisponível até o cliente escolher uma opção válida.

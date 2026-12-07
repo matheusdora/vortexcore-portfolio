@@ -16,6 +16,14 @@ Shopify, Liquid e HTML no tema. Google Search Console para verificar a seleção
 
 O ajuste no tema foi registrado. A URL escolhida pelo Google depende de novo rastreamento e conferência no Search Console.
 
-## 📚 Evidência sugerida
+## 📚 Evidência reproduzível com dados fictícios
 
-Comparar caminhos fictícios antes e depois. Registrar separadamente a inspeção após rastreamento quando houver evidência.
+Usa caminhos fictícios para mostrar o alinhamento entre o link interno de produto e a URL canônica. A normalização mantém o caminho paginado de uma coleção. O teste verifica a regra de links. A seleção da canônica pelo Google continua sujeita a novo rastreamento e inspeção no Search Console.
+
+[Ver o exemplo e os testes](exemplo/evidencia.test.mjs).
+
+Na raiz do repositório, execute com Node.js:
+
+```sh
+node --test projetos/ecommerce/urls-canonicas/exemplo/evidencia.test.mjs
+```

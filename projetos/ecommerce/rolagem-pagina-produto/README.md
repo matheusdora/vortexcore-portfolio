@@ -16,6 +16,14 @@ Shopify, Liquid, JavaScript e CSS na página de produto.
 
 O histórico do tema registra a correção. O resultado pode ser demonstrado com uma gravação comparativa.
 
-## 📚 Evidência sugerida
+## 📚 Evidência reproduzível com dados fictícios
 
-Recriar o comportamento com dados fictícios e mostrar que o rodapé continua alcançável após redimensionar a janela.
+Compara duas medições simuladas. O cálculo anterior do exemplo soma espaço a uma altura que já incluía o ajuste. A versão estável mede sempre o conteúdo original e aplica o espaço uma vez. O teste verifica a altura calculada. A rolagem e o acesso ao rodapé em um navegador dependem da validação visual no tema.
+
+[Ver o exemplo e os testes](exemplo/evidencia.test.mjs).
+
+Na raiz do repositório, execute com Node.js:
+
+```sh
+node --test projetos/ecommerce/rolagem-pagina-produto/exemplo/evidencia.test.mjs
+```
