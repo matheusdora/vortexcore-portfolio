@@ -1,13 +1,7 @@
 import { deepEqual, equal } from 'node:assert/strict';
 import { test } from 'node:test';
 
-const rotas = new Map([
-  ['estudante', '/cadastro/estudante'],
-  ['medico', '/cadastro/medico'],
-  ['instituicao', '/cadastro/instituicao'],
-  ['embaixador', '/contato/embaixadores'],
-]);
-const destino = (perfil) => rotas.get(perfil) ?? null;
+import { destino } from '../../../../docs/cadastro-por-perfil/rotas.mjs';
 
 test('envia cada perfil ao cadastro correspondente', () => {
   deepEqual(['estudante', 'medico', 'instituicao'].map(destino),
