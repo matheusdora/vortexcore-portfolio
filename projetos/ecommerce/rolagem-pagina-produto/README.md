@@ -16,6 +16,12 @@ Shopify, Liquid, JavaScript e CSS na página de produto.
 
 O histórico do tema registra a correção. O resultado pode ser demonstrado com uma gravação comparativa.
 
+## 🖱️ Demonstração interativa
+
+[**Abrir a demonstração no navegador**](https://matheusdora.github.io/vortexcore-portfolio/rolagem-pagina-produto/) e escolha um cenário para ver o fluxo e seu resultado com dados fictícios.
+
+[**Ver resultados no GitHub Actions**](https://github.com/matheusdora/vortexcore-portfolio/actions/workflows/testar-cases.yml)
+
 ## 📚 Evidência reproduzível com dados fictícios
 
 Compara duas medições simuladas. O cálculo anterior do exemplo soma espaço a uma altura que já incluía o ajuste. A versão estável mede sempre o conteúdo original e aplica o espaço uma vez. O teste verifica a altura calculada. A rolagem e o acesso ao rodapé em um navegador dependem da validação visual no tema.

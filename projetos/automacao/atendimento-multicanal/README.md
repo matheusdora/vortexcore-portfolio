@@ -16,6 +16,12 @@ Chatwoot, n8n (JavaScript para validação do webhook e montagem das respostas),
 
 Testes funcionais validaram a coleta de informações e o direcionamento no site e no WhatsApp.
 
+## 🖱️ Demonstração interativa
+
+[**Abrir a demonstração no navegador**](https://matheusdora.github.io/vortexcore-portfolio/atendimento-multicanal/) e escolha um cenário para ver o fluxo e seu resultado com dados fictícios.
+
+[**Ver resultados no GitHub Actions**](https://github.com/matheusdora/vortexcore-portfolio/actions/workflows/testar-cases.yml)
+
 ## 📚 Demonstração com dados fictícios
 
 As imagens recriam a conversa no WhatsApp. A mesma regra de encaminhamento é apresentada para os dois canais. O exemplo em JavaScript roda localmente com Node.js e usa apenas uma base fictícia, sem conectar a serviços externos.

@@ -1,14 +1,7 @@
 import { deepEqual, equal } from 'node:assert/strict';
 import { test } from 'node:test';
 
-function registrar(registros, inscricaoId) {
-  const existente = registros.get(inscricaoId);
-  if (existente) return existente;
-
-  const registro = { inscricaoId, presente: true, certificadoId: 'CERT-' + inscricaoId };
-  registros.set(inscricaoId, registro);
-  return registro;
-}
+import { registrar } from './check-in.mjs';
 
 test('registra presença e associa um certificado simulado', () => {
   const registros = new Map();

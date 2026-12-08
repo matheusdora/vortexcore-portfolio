@@ -1,0 +1,60 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, sans-serif;
+  background: #f7f3fa;
+  color: #21132b;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+main {
+  max-width: 40rem;
+  margin: auto;
+  padding: 2rem 1.25rem 9rem;
+}
+.marca { color: #612490; font-weight: 750; }
+h1 { font-size: clamp(2rem, 7vw, 3rem); margin-bottom: .25rem; }
+h2 { font-size: 1.1rem; }
+section { margin-top: 2rem; }
+.opcoes { display: flex; flex-wrap: wrap; gap: .65rem; }
+button {
+  border: 1px solid #a391ad;
+  border-radius: .55rem;
+  background: white;
+  color: inherit;
+  min-height: 2.75rem;
+  padding: .65rem 1rem;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+button[aria-pressed="true"], #comprar {
+  background: #612490;
+  border-color: #612490;
+  color: white;
+}
+button:disabled, #comprar:disabled {
+  color: #574763;
+  background: #eee7f2;
+  border-color: #cdbed4;
+  cursor: default;
+}
+button:focus-visible { outline: 3px solid #a550d7; outline-offset: 3px; }
+.barra {
+  position: fixed;
+  inset: auto 0 0;
+  background: white;
+  border-top: 1px solid #e6dce9;
+  padding: 1rem 1.25rem;
+}
+.barra-conteudo {
+  max-width: 37.5rem;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: .6rem;
+}
+#precos { display: grid; }
+#preco-atual { font-size: 1.25rem; }
+#preco-anterior { color: #66576d; }

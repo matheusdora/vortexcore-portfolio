@@ -16,6 +16,12 @@ Shopify, Liquid e HTML no tema. Google Search Console para verificar a seleção
 
 O ajuste no tema foi registrado. A URL escolhida pelo Google depende de novo rastreamento e conferência no Search Console.
 
+## 🖱️ Demonstração interativa
+
+[**Abrir a demonstração no navegador**](https://matheusdora.github.io/vortexcore-portfolio/urls-canonicas/) e escolha um cenário para ver o fluxo e seu resultado com dados fictícios.
+
+[**Ver resultados no GitHub Actions**](https://github.com/matheusdora/vortexcore-portfolio/actions/workflows/testar-cases.yml)
+
 ## 📚 Evidência reproduzível com dados fictícios
 
 Usa caminhos fictícios para mostrar o alinhamento entre o link interno de produto e a URL canônica. A normalização mantém o caminho paginado de uma coleção. O teste verifica a regra de links. A seleção da canônica pelo Google continua sujeita a novo rastreamento e inspeção no Search Console.

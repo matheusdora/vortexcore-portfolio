@@ -2,9 +2,7 @@ import { deepEqual, equal } from 'node:assert/strict';
 import { test } from 'node:test';
 
 const alturaReal = 640;
-const espaco = 80;
-const calculoInstavel = (alturaJaAjustada) => alturaJaAjustada + espaco;
-const calculoEstavel = (alturaConteudo) => alturaConteudo + espaco;
+import { calculoInstavel, calculoEstavel } from './rolagem.mjs';
 
 test('demonstra o crescimento quando a altura ajustada vira a próxima entrada', () => {
   let altura = alturaReal;

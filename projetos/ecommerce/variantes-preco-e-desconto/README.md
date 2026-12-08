@@ -16,6 +16,12 @@ Shopify, Liquid, JavaScript, HTML e CSS.
 
 O histórico do tema registra os ajustes. Inclua uma gravação dos cenários para documentar o comportamento observado.
 
+## 🖱️ Demonstração interativa
+
+[**Abrir a demonstração no navegador**](https://matheusdora.github.io/vortexcore-portfolio/variantes-preco-e-desconto/) e escolha um cenário para ver o fluxo e seu resultado com dados fictícios.
+
+[**Ver resultados no GitHub Actions**](https://github.com/matheusdora/vortexcore-portfolio/actions/workflows/testar-cases.yml)
+
 ## 📚 Demonstração com dados fictícios
 
 O exemplo em JavaScript recria a regra de seleção localmente. A busca lista os tamanhos existentes no modelo e sinaliza quais estão esgotados. O preço aparece após uma combinação válida. Se o tamanho anterior não existir no novo modelo, a compra fica indisponível até o cliente escolher uma opção válida.

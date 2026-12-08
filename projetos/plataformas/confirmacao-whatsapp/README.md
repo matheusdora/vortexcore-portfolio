@@ -16,6 +16,12 @@ TypeScript, WhatsApp Business Platform (API da Meta) e webhooks.
 
 O clique em Confirmar participação e a atualização da inscrição foram validados em produção.
 
+## 🖱️ Demonstração interativa
+
+[**Abrir a demonstração no navegador**](https://matheusdora.github.io/vortexcore-portfolio/confirmacao-whatsapp/) e escolha um cenário para ver o fluxo e seu resultado com dados fictícios.
+
+[**Ver resultados no GitHub Actions**](https://github.com/matheusdora/vortexcore-portfolio/actions/workflows/testar-cases.yml)
+
 ## 📚 Demonstração com dados fictícios
 
 O exemplo recria a regra de confirmação em TypeScript. O JSON representa um evento simplificado recebido após o clique. A inscrição é armazenada em memória durante a execução. A demonstração roda localmente com Node.js 24 e dispensa credenciais e serviços externos.

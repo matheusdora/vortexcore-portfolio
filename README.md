@@ -2,6 +2,8 @@
 
 Cases de desenvolvimento de software, plataformas digitais e automação de processos. Abra cada case para ver a solução, as evidências e o que foi validado.
 
+[**Abrir o catálogo de demonstrações**](https://matheusdora.github.io/vortexcore-portfolio/) · [Ver resultados dos testes](https://github.com/matheusdora/vortexcore-portfolio/actions/workflows/testar-cases.yml)
+
 ## Automação de atendimento
 
 | Case | O que resolve | Tecnologias |

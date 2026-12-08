@@ -16,6 +16,12 @@ JavaScript (Google Apps Script), Chatwoot e Microsoft Outlook.
 
 O teste funcional validou a atualização do status no resumo após o encerramento de um atendimento pelo Outlook.
 
+## 🖱️ Demonstração interativa
+
+[**Abrir a demonstração no navegador**](https://matheusdora.github.io/vortexcore-portfolio/sac-prazos-email/) e escolha um cenário para ver o fluxo e seu resultado com dados fictícios.
+
+[**Ver resultados no GitHub Actions**](https://github.com/matheusdora/vortexcore-portfolio/actions/workflows/testar-cases.yml)
+
 ## 📚 Demonstração com dados fictícios
 
 A demonstração em JavaScript recria a regra do resumo. Ela compara os prazos com um horário de referência em UTC, classifica os atendimentos e só inclui o link do e-mail quando há vínculo. Em seguida, simula o encerramento de um atendimento e recalcula o resumo. A execução usa arquivos locais e não envia e-mails nem acessa o Outlook.

@@ -18,9 +18,9 @@ O formulário de contato foi validado em produção.
 
 ## 🖱️ Demonstração interativa
 
-[**Abrir a demonstração no navegador**](https://matheusdora.github.io/vortexcore-portfolio/cadastro-por-perfil/) e escolha um perfil ou o programa de embaixadores. A tela mostra a rota simulada, sem enviar dados.
+[**Abrir a demonstração no navegador**](https://matheusdora.github.io/vortexcore-portfolio/cadastro-por-perfil/) e escolha um cenário para ver o fluxo e seu resultado com dados fictícios.
 
-[**Ver resultados no GitHub Actions**](https://github.com/matheusdora/vortexcore-portfolio/actions/workflows/testar-cadastro-por-perfil.yml) · [Ver a regra de roteamento](../../../docs/cadastro-por-perfil/rotas.mjs)
+[**Ver resultados no GitHub Actions**](https://github.com/matheusdora/vortexcore-portfolio/actions/workflows/testar-cases.yml)
 
 ## 📚 Evidência reproduzível com dados fictícios
 
